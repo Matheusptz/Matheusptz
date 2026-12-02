@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou o Matheus Petzinger 👋
 
-<!--
-**Matheusptz/Matheusptz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista de SIG | Geoprocessamento | Sensoriamento Remoto
+Graduado em Análise e Desenvolvimento de Sistemas
 
-Here are some ideas to get you started:
+## O que eu faço
+- Mapas temáticos e análises espaciais
+- Modelagem e migração de bancos PostgreSQL/PostGIS
+- Automação de rotinas de SIG com Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+PostGIS · PostgreSQL · Python · QGIS · ArcGIS Pro · ENVI · Docker · Linux
+
+## Projetos em destaque
+- [geo-automacao-python](https://github.com/Matheusptz/geo-automacao-python)
+
+## Contato
+- LinkedIn: https://www.linkedin.com/in/matheus-petzinger-373984264
+- E-mail: matheuspetzingerasp@gmail.com
+- Aberto a projetos freelance
